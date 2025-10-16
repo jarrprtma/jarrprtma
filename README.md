@@ -4,7 +4,7 @@
   <img src="Banner.gif">
 </p>
 
-Hello, I'm **FAJAR PRATAMA, a passionate Designer and open source developer based. With a keen eye for aesthetics and a love for technology, I bring a unique blend of creativity and technical expertise to every project. As a seasoned open sourcer and freelancer, I've successfully collaborated with diverse clients, delivering tailor-made solutions that not only meet but exceed expectations.
+Hello, I'm **FAJAR PRATAMA**, a passionate Designer and open source developer based. With a keen eye for aesthetics and a love for technology, I bring a unique blend of creativity and technical expertise to every project. As a seasoned open sourcer and freelancer, I've successfully collaborated with diverse clients, delivering tailor-made solutions that not only meet but exceed expectations.
 
 - 🔭 I'm currently studying at **SMAN 2 MANDAU**
 
